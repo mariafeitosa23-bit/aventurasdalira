@@ -1,0 +1,6 @@
+{
+  "name": "Aventuras de Lira - Plataforma 3D",
+  "description": "Jogo 3D de plataforma e aventura com Lira explorando cinco mundos mágicos, coletando moedas, derrotando chefes e desbloqueando roupas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
